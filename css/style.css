@@ -1,0 +1,213 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #e23744;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo img {
+    height: 35px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+
+header ul li {
+    margin-left: 30px;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: opacity 0.3s ease;
+}
+
+header ul li a:hover {
+    opacity: 0.8;
+}
+
+/* =========================
+   FIRST SECTION (MAIN HERO)
+========================= */
+main section:first-child {
+    height: calc(100vh - 120px);
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("../img/bg.png") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+main section:first-child img {
+    width: 260px;
+    margin-bottom: 20px;
+    animation: fadeDown 1s ease;
+}
+
+main section:first-child p {
+    font-size: 22px;
+    margin-bottom: 25px;
+    animation: fadeUp 1.2s ease;
+}
+
+main section:first-child input {
+    width: 420px;
+    max-width: 90%;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* =========================
+   HERO CLASS SECTION
+========================= */
+.hero {
+    display: none;
+}
+/* (hidden so it doesn't duplicate UI) */
+
+/* =========================
+   WHY CHOOSE US SECTION
+========================= */
+main section:nth-child(3) {
+    background-color: #f8f8f8;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+main section:nth-child(3) h2 {
+    color: #e23744;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+main section:nth-child(3) p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 50px;
+}
+
+/* =========================
+   CARDS
+========================= */
+.cards {
+    background: white;
+    padding: 50px 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #e23744;
+    color: white;
+    padding: 30px 25px;
+    width: 260px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(226,55,68,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(226,55,68,0.45);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #f8f8f8;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px 25px;
+    }
+
+    header ul li {
+        margin-left: 15px;
+    }
+
+    main section:first-child p {
+        font-size: 18px;
+    }
+}
